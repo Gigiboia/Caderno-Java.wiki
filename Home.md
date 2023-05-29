@@ -52,3 +52,7 @@
   `println (myText)`
 
 `}`
+
+***
+** 3- Operadores matemáticos Kotlin
+** 4-
