@@ -60,3 +60,6 @@ https://github.com/Gigiboia/Caderno-Java/blob/main/main%20(1).kt
 ***
 
 **4-Condição if else kotlin**
+https://github.com/Gigiboia/Caderno-Java/blob/main/main%20(2).kt
+
+***
